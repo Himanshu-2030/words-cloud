@@ -1,0 +1,152 @@
+[
+  {
+    "id": "cloud_p1_001",
+    "quote": "Discipline is choosing between what you want now and what you want most.",
+    "author": "Abraham Lincoln",
+    "category": "Discipline & Daily routine",
+    "tags": "discipline,focus,consistency,habits",
+    "tone": "empowering",
+    "intensity": 5,
+    "is_premium": 0
+  },
+  {
+    "id": "cloud_p1_002",
+    "quote": "You do not rise to the level of your goals. You fall to the level of your systems.",
+    "author": "James Clear",
+    "category": "Building good habits",
+    "tags": "habits,discipline,consistency,mindset",
+    "tone": "clarity",
+    "intensity": 5,
+    "is_premium": 0
+  },
+  {
+    "id": "cloud_p1_003",
+    "quote": "Peace is the result of retraining your mind to process life as it is, rather than as you think it should be.",
+    "author": "Wayne Dyer",
+    "category": "Inner peace & Calm",
+    "tags": "peace,calm,mindfulness,presence",
+    "tone": "calm",
+    "intensity": 4,
+    "is_premium": 0
+  },
+  {
+    "id": "cloud_p1_004",
+    "quote": "Waste no more time arguing about what a good person should be. Be one.",
+    "author": "Marcus Aurelius",
+    "category": "Stoicism & Ancient wisdom",
+    "tags": "stoicism,philosophy,wisdom,discipline",
+    "tone": "stoic",
+    "intensity": 5,
+    "is_premium": 0
+  },
+  {
+    "id": "cloud_p1_005",
+    "quote": "The right people will never make you shrink to fit inside their comfort zone.",
+    "author": "Anonymous",
+    "category": "Self-worth & Confidence",
+    "tags": "self_worth,confidence,boundaries,self_respect",
+    "tone": "empowering",
+    "intensity": 4,
+    "is_premium": 0
+  },
+  {
+    "id": "cloud_p1_006",
+    "quote": "Small quiet mornings build the life you used to pray for.",
+    "author": "Anonymous",
+    "category": "Start your day strong",
+    "tags": "morning,routine,gratitude,consistency",
+    "tone": "uplifting",
+    "intensity": 4,
+    "is_premium": 0
+  },
+  {
+    "id": "cloud_p1_007",
+    "quote": "Love is not about possession; it is about appreciation and presence.",
+    "author": "Anonymous",
+    "category": "Love & Relationships",
+    "tags": "love,relationships,presence,trust",
+    "tone": "warm",
+    "intensity": 4,
+    "is_premium": 0
+  },
+  {
+    "id": "cloud_p1_008",
+    "quote": "Your nervous system doesn't need perfection; it needs safety and consistency.",
+    "author": "Anonymous",
+    "category": "Overthinking & Anxiety",
+    "tags": "anxiety,overthinking,healing,calm",
+    "tone": "gentle",
+    "intensity": 4,
+    "is_premium": 0
+  },
+  {
+    "id": "cloud_p1_009",
+    "quote": "Make silence your unfair advantage. Build in private until the work speaks.",
+    "author": "Anonymous",
+    "category": "Success & Ambition",
+    "tags": "ambition,success,focus,hustle",
+    "tone": "driven",
+    "intensity": 5,
+    "is_premium": 0
+  },
+  {
+    "id": "cloud_p1_010",
+    "quote": "Nothing can dim the light that shines from within.",
+    "author": "Maya Angelou",
+    "category": "Self-love & Acceptance",
+    "tags": "self_love,inner_strength,confidence,light",
+    "tone": "uplifting",
+    "intensity": 5,
+    "is_premium": 0
+  },
+  {
+    "id": "cloud_p1_011",
+    "quote": "Wealth is the ability to fully experience life.",
+    "author": "Henry David Thoreau",
+    "category": "Money & Wealth creation",
+    "tags": "wealth,mindfulness,freedom,perspective",
+    "tone": "reflective",
+    "intensity": 4,
+    "is_premium": 1
+  },
+  {
+    "id": "cloud_p1_012",
+    "quote": "He who has a why to live can bear almost any how.",
+    "author": "Friedrich Nietzsche",
+    "category": "Mental toughness",
+    "tags": "mental_toughness,purpose,resilience,philosophy",
+    "tone": "stoic",
+    "intensity": 5,
+    "is_premium": 1
+  },
+  {
+    "id": "cloud_p1_013",
+    "quote": "Protect your peace at the cost of people's temporary opinions.",
+    "author": "Anonymous",
+    "category": "Toxic relationships & Boundaries",
+    "tags": "boundaries,peace,self_respect,healing",
+    "tone": "empowering",
+    "intensity": 5,
+    "is_premium": 0
+  },
+  {
+    "id": "cloud_p1_014",
+    "quote": "What is meant for you will never require you to beg for it.",
+    "author": "Anonymous",
+    "category": "Moving on & Letting go",
+    "tags": "letting_go,healing,self_worth,trust",
+    "tone": "calm",
+    "intensity": 4,
+    "is_premium": 0
+  },
+  {
+    "id": "cloud_p1_015",
+    "quote": "Every rep when you want to quit rewires who you become.",
+    "author": "Anonymous",
+    "category": "Gym & Workout motivation",
+    "tags": "fitness,discipline,mental_toughness,endurance",
+    "tone": "driven",
+    "intensity": 5,
+    "is_premium": 0
+  }
+]

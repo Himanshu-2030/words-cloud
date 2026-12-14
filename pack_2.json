@@ -1,0 +1,52 @@
+[
+  {
+    "id": "cloud_p2_001",
+    "quote": "Consistency beats intensity when intensity burns you out.",
+    "author": "Anonymous",
+    "category": "Consistency & Daily grind",
+    "tags": "consistency,discipline,habits,focus",
+    "tone": "empowering",
+    "intensity": 5,
+    "is_premium": 0
+  },
+  {
+    "id": "cloud_p2_002",
+    "quote": "You don't have to control your thoughts. You just have to stop letting them control you.",
+    "author": "Dan Millman",
+    "category": "Mindfulness & Presence",
+    "tags": "mindfulness,calm,overthinking,peace",
+    "tone": "calm",
+    "intensity": 5,
+    "is_premium": 0
+  },
+  {
+    "id": "cloud_p2_003",
+    "quote": "Healing is not linear, and neither is growth. Keep showing up for yourself.",
+    "author": "Anonymous",
+    "category": "Mental healing & Being present",
+    "tags": "healing,growth,self_love,patience",
+    "tone": "gentle",
+    "intensity": 4,
+    "is_premium": 0
+  },
+  {
+    "id": "cloud_p2_004",
+    "quote": "Do not spoil what you have by desiring what you have not.",
+    "author": "Epicurus",
+    "category": "Gratitude & Feeling blessed",
+    "tags": "gratitude,stoicism,peace,wisdom",
+    "tone": "reflective",
+    "intensity": 4,
+    "is_premium": 0
+  },
+  {
+    "id": "cloud_p2_005",
+    "quote": "Your future self is watching you right now through memories.",
+    "author": "Aubrey de Grey",
+    "category": "Vision & Big dreams",
+    "tags": "vision,ambition,purpose,action",
+    "tone": "driven",
+    "intensity": 5,
+    "is_premium": 1
+  }
+]

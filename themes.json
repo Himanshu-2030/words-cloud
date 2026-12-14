@@ -1,0 +1,745 @@
+{
+  "version": 3,
+  "themes": [
+    {
+      "id": "cloud_alpine_peaks",
+      "name": "Alpine Mist",
+      "category": "Nature",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#4A607A",
+        "#223042",
+        "#0E151F"
+      ],
+      "font_style": "editorialSerif",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_kyoto_bamboo",
+      "name": "Bamboo Stillness",
+      "category": "Nature",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#2E4E36",
+        "#1A2E20",
+        "#0C170F"
+      ],
+      "font_style": "editorialSerif",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_desert_moon",
+      "name": "Dusk Horizon",
+      "category": "Aesthetic",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#8E6D62",
+        "#473A4A",
+        "#191B26"
+      ],
+      "font_style": "poeticItalic",
+      "overlay_darkness": 0.4,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_ocean_cliff",
+      "name": "Ocean Horizon",
+      "category": "Nature",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1505118380757-91f5f5632de0?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#2C5364",
+        "#203A43",
+        "#0F2027"
+      ],
+      "font_style": "editorialSerif",
+      "overlay_darkness": 0.4,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_velvet_night",
+      "name": "Velvet Night",
+      "category": "Dark",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#1E2538",
+        "#121622",
+        "#080A10"
+      ],
+      "font_style": "modernSans",
+      "overlay_darkness": 0.44,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_soft_clouds",
+      "name": "Cloud Pastel",
+      "category": "Aesthetic",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1501630834273-4b5604d2ee31?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#9BA8B8",
+        "#657489",
+        "#2D3642"
+      ],
+      "font_style": "poeticItalic",
+      "overlay_darkness": 0.44,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_rainy_window",
+      "name": "City Rain Bokeh",
+      "category": "Dark",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1515694346937-94d85e41e6f0?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#2C2119",
+        "#1A1E29",
+        "#0B0D12"
+      ],
+      "font_style": "poeticItalic",
+      "overlay_darkness": 0.44,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_morning_linen",
+      "name": "Morning Shadows",
+      "category": "Aesthetic",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#D5C3B3",
+        "#9E8978",
+        "#4A3E35"
+      ],
+      "font_style": "editorialSerif",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_emerald_valley",
+      "name": "Emerald Valley",
+      "category": "Nature",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1433086966358-54859d0ed716?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#2E4C3B",
+        "#1A2E23",
+        "#0B1610"
+      ],
+      "font_style": "editorialSerif",
+      "overlay_darkness": 0.4,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_calm_waves",
+      "name": "Midnight Tide",
+      "category": "Dark",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#1D3557",
+        "#14243B",
+        "#0A121E"
+      ],
+      "font_style": "modernSans",
+      "overlay_darkness": 0.45,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_waterfall_cascade",
+      "name": "Waterfall Mist",
+      "category": "Nature",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1436968188282-5dc61aae3d81?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#2A423C",
+        "#162622",
+        "#0B1412"
+      ],
+      "font_style": "editorialSerif",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_tropical_palm",
+      "name": "Tropical Palm",
+      "category": "Nature",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1529313300790-70966a876b56?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#2E5A44",
+        "#1A382A",
+        "#0D1F17"
+      ],
+      "font_style": "poeticItalic",
+      "overlay_darkness": 0.4,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_001",
+      "name": "Curated Scene 1",
+      "category": "Nature",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1614978474506-42d30acd205d?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "editorialSerif",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_002",
+      "name": "Curated Scene 2",
+      "category": "Aesthetic",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1500485035595-cbe6f645feb1?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "poeticItalic",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_003",
+      "name": "Curated Scene 3",
+      "category": "Dark",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1553649084-3e42773ff0e3?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "modernSans",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_004",
+      "name": "Curated Scene 4",
+      "category": "Nature",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1691483059022-e8ad9f2d9d12?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "editorialSerif",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_005",
+      "name": "Curated Scene 5",
+      "category": "Aesthetic",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1511207538754-e8555f2bc187?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "poeticItalic",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_006",
+      "name": "Curated Scene 6",
+      "category": "Dark",
+      "background_type": "image",
+      "image_url": "https://plus.unsplash.com/premium_photo-1664117436431-aaa0d75814fe?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "modernSans",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_007",
+      "name": "Curated Scene 7",
+      "category": "Nature",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1568729679038-06e52f6eb820?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "editorialSerif",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_008",
+      "name": "Curated Scene 8",
+      "category": "Aesthetic",
+      "background_type": "image",
+      "image_url": "https://plus.unsplash.com/premium_photo-1670764038847-002aa56b96d4?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "poeticItalic",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_009",
+      "name": "Curated Scene 9",
+      "category": "Dark",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1654684619111-d4a55c79b286?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "modernSans",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_010",
+      "name": "Curated Scene 10",
+      "category": "Nature",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1595239541400-63a8eb5b3c24?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "editorialSerif",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_011",
+      "name": "Curated Scene 11",
+      "category": "Aesthetic",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1571987906345-1b41e18ccf94?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "poeticItalic",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_012",
+      "name": "Curated Scene 12",
+      "category": "Dark",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1535049883634-993346531df6?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "modernSans",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_013",
+      "name": "Curated Scene 13",
+      "category": "Nature",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1521567602683-a6760a3a2cc3?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "editorialSerif",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_014",
+      "name": "Curated Scene 14",
+      "category": "Aesthetic",
+      "background_type": "image",
+      "image_url": "https://plus.unsplash.com/premium_photo-1668916513964-fa8e252bafaf?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "poeticItalic",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_015",
+      "name": "Curated Scene 15",
+      "category": "Dark",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1586783817749-7c202573334a?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "modernSans",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_016",
+      "name": "Curated Scene 16",
+      "category": "Nature",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1602484112059-fcc010eedb35?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "editorialSerif",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_017",
+      "name": "Curated Scene 17",
+      "category": "Aesthetic",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1767895193126-c51e59e71f77?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "poeticItalic",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_018",
+      "name": "Curated Scene 18",
+      "category": "Dark",
+      "background_type": "image",
+      "image_url": "https://plus.unsplash.com/premium_photo-1664004039875-73287d82e396?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "modernSans",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_019",
+      "name": "Curated Scene 19",
+      "category": "Nature",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1696817750199-83cdf3d5a3a6?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "editorialSerif",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_020",
+      "name": "Curated Scene 20",
+      "category": "Aesthetic",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1643106027845-1ab7dd206378?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "poeticItalic",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_021",
+      "name": "Curated Scene 21",
+      "category": "Dark",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1737716283110-bde629ea15d8?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "modernSans",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_022",
+      "name": "Curated Scene 22",
+      "category": "Nature",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1503038936394-899c7389c9fe?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "editorialSerif",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_023",
+      "name": "Curated Scene 23",
+      "category": "Aesthetic",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1661842430832-5fb02c825a12?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "poeticItalic",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_024",
+      "name": "Curated Scene 24",
+      "category": "Dark",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1634284161998-293e5770d9b8?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "modernSans",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_025",
+      "name": "Curated Scene 25",
+      "category": "Nature",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1538666986359-7be4d223e7de?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "editorialSerif",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_026",
+      "name": "Curated Scene 26",
+      "category": "Aesthetic",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1728304239391-3e6cb392bb93?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "poeticItalic",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_027",
+      "name": "Curated Scene 27",
+      "category": "Dark",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1571346145801-c72614fe989f?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "modernSans",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_028",
+      "name": "Curated Scene 28",
+      "category": "Nature",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1662856704830-ffc099a4504d?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "editorialSerif",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_029",
+      "name": "Curated Scene 29",
+      "category": "Aesthetic",
+      "background_type": "image",
+      "image_url": "https://plus.unsplash.com/premium_photo-1671595307190-b119be73313a?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "poeticItalic",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_030",
+      "name": "Curated Scene 30",
+      "category": "Dark",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1705046591374-4047060cc792?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "modernSans",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_031",
+      "name": "Curated Scene 31",
+      "category": "Nature",
+      "background_type": "image",
+      "image_url": "https://plus.unsplash.com/premium_photo-1696233005540-c768b75bae95?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "editorialSerif",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_032",
+      "name": "Curated Scene 32",
+      "category": "Aesthetic",
+      "background_type": "image",
+      "image_url": "https://plus.unsplash.com/premium_photo-1669018131095-3387e6a6b488?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "poeticItalic",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_033",
+      "name": "Curated Scene 33",
+      "category": "Dark",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1722604566112-ba332b2981f3?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "modernSans",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_034",
+      "name": "Curated Scene 34",
+      "category": "Nature",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1722604556536-0d842423379b?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "editorialSerif",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_035",
+      "name": "Curated Scene 35",
+      "category": "Aesthetic",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1722604556507-f5b7ae7c49a5?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "poeticItalic",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_036",
+      "name": "Curated Scene 36",
+      "category": "Dark",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1722604556475-d173fa74c4c6?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "modernSans",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_037",
+      "name": "Curated Scene 37",
+      "category": "Nature",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1662133050087-ad218fd5235d?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "editorialSerif",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_038",
+      "name": "Curated Scene 38",
+      "category": "Aesthetic",
+      "background_type": "image",
+      "image_url": "https://plus.unsplash.com/premium_photo-1675034914002-5a67ef53ce18?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "poeticItalic",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_039",
+      "name": "Curated Scene 39",
+      "category": "Dark",
+      "background_type": "image",
+      "image_url": "https://images.unsplash.com/photo-1720190872384-f2bc0a2622cc?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "modernSans",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    },
+    {
+      "id": "cloud_curated_040",
+      "name": "Curated Scene 40",
+      "category": "Nature",
+      "background_type": "image",
+      "image_url": "https://plus.unsplash.com/premium_photo-1792711189174-16d352acbe4c?auto=format&fit=crop&w=1080&h=1920&q=80",
+      "gradient_colors": [
+        "#24262B",
+        "#141416"
+      ],
+      "font_style": "editorialSerif",
+      "overlay_darkness": 0.42,
+      "is_premium": 0
+    }
+  ]
+}
